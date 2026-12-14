@@ -1,0 +1,611 @@
+{
+  "model": "Illustrative unit-flight constant-angular-acceleration rotor, not calibrated coin physics. Controlled launch cancels kappa*s; randomized h is hypothetical reversible asymmetry. A computes landing angle; B omits beta; C refines if beta/(2sigma)>.001; D exact closed-form kernel. All share seeded random draws for paired comparisons.",
+  "seed": 20261214,
+  "beta": 1e-8,
+  "kappa": 0.0154,
+  "n": 1024,
+  "reps": 512,
+  "critical": 539,
+  "actualSize": 0.04881181637616697,
+  "ordinary": [
+    {
+      "s": -1,
+      "h": -1,
+      "p": 0.492299995
+    },
+    {
+      "s": -1,
+      "h": 1,
+      "p": 0.492300005
+    },
+    {
+      "s": 1,
+      "h": -1,
+      "p": 0.507699995
+    },
+    {
+      "s": 1,
+      "h": 1,
+      "p": 0.507700005
+    }
+  ],
+  "ordinaryHeads": 0.49999999999999994,
+  "ordinarySame": 0.5077,
+  "configs": [
+    {
+      "sigma": 1,
+      "delta": 5e-9,
+      "p": 0.500000005,
+      "analyticPower": 0.04881184875264682,
+      "approxN80": 61825572320197656,
+      "kl": 5.0000000015938564e-17,
+      "rows": [
+        {
+          "kind": "A-rotor",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262121,
+          "heads": 262154,
+          "rejections": 29,
+          "observedContrast": 0.4999561309814453,
+          "headsRate": 0.5000190734863281,
+          "rejectionRate": 0.056640625,
+          "refined": 0,
+          "angles": 524288
+        },
+        {
+          "kind": "B-omit",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262121,
+          "heads": 262154,
+          "rejections": 29,
+          "observedContrast": 0.4999561309814453,
+          "headsRate": 0.5000190734863281,
+          "rejectionRate": 0.056640625,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "C-adaptive",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262121,
+          "heads": 262154,
+          "rejections": 29,
+          "observedContrast": 0.4999561309814453,
+          "headsRate": 0.5000190734863281,
+          "rejectionRate": 0.056640625,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "D-exact-kernel",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262121,
+          "heads": 262154,
+          "rejections": 29,
+          "observedContrast": 0.4999561309814453,
+          "headsRate": 0.5000190734863281,
+          "rejectionRate": 0.056640625,
+          "refined": 0,
+          "angles": 0
+        }
+      ]
+    },
+    {
+      "sigma": 0.01,
+      "delta": 5e-7,
+      "p": 0.5000005,
+      "analyticPower": 0.048815054109113125,
+      "approxN80": 6182557232020,
+      "kl": 4.999999999079227e-13,
+      "rows": [
+        {
+          "kind": "A-rotor",
+          "n": 1024,
+          "reps": 512,
+          "successes": 261585,
+          "heads": 262132,
+          "rejections": 24,
+          "observedContrast": 0.4989337921142578,
+          "headsRate": 0.49997711181640625,
+          "rejectionRate": 0.046875,
+          "refined": 0,
+          "angles": 524288
+        },
+        {
+          "kind": "B-omit",
+          "n": 1024,
+          "reps": 512,
+          "successes": 261585,
+          "heads": 262132,
+          "rejections": 24,
+          "observedContrast": 0.4989337921142578,
+          "headsRate": 0.49997711181640625,
+          "rejectionRate": 0.046875,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "C-adaptive",
+          "n": 1024,
+          "reps": 512,
+          "successes": 261585,
+          "heads": 262132,
+          "rejections": 24,
+          "observedContrast": 0.4989337921142578,
+          "headsRate": 0.49997711181640625,
+          "rejectionRate": 0.046875,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "D-exact-kernel",
+          "n": 1024,
+          "reps": 512,
+          "successes": 261585,
+          "heads": 262132,
+          "rejections": 24,
+          "observedContrast": 0.4989337921142578,
+          "headsRate": 0.49997711181640625,
+          "rejectionRate": 0.046875,
+          "refined": 0,
+          "angles": 0
+        }
+      ]
+    },
+    {
+      "sigma": 0.0001,
+      "delta": 0.000049999999999999996,
+      "p": 0.50005,
+      "analyticPower": 0.04913644003099521,
+      "approxN80": 618255724,
+      "kl": 5.000000008325439e-9,
+      "rows": [
+        {
+          "kind": "A-rotor",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262335,
+          "heads": 262200,
+          "rejections": 20,
+          "observedContrast": 0.5003643035888672,
+          "headsRate": 0.5001068115234375,
+          "rejectionRate": 0.0390625,
+          "refined": 0,
+          "angles": 524288
+        },
+        {
+          "kind": "B-omit",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262306,
+          "heads": 262209,
+          "rejections": 20,
+          "observedContrast": 0.5003089904785156,
+          "headsRate": 0.5001239776611328,
+          "rejectionRate": 0.0390625,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "C-adaptive",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262306,
+          "heads": 262209,
+          "rejections": 20,
+          "observedContrast": 0.5003089904785156,
+          "headsRate": 0.5001239776611328,
+          "rejectionRate": 0.0390625,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "D-exact-kernel",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262335,
+          "heads": 262200,
+          "rejections": 20,
+          "observedContrast": 0.5003643035888672,
+          "headsRate": 0.5001068115234375,
+          "rejectionRate": 0.0390625,
+          "refined": 0,
+          "angles": 0
+        }
+      ]
+    },
+    {
+      "sigma": 0.000001,
+      "delta": 0.005,
+      "p": 0.505,
+      "analyticPower": 0.09069553588145254,
+      "approxN80": 61826,
+      "kl": 0.000050000833366667906,
+      "rows": [
+        {
+          "kind": "A-rotor",
+          "n": 1024,
+          "reps": 512,
+          "successes": 264647,
+          "heads": 262086,
+          "rejections": 46,
+          "observedContrast": 0.5047740936279297,
+          "headsRate": 0.4998893737792969,
+          "rejectionRate": 0.08984375,
+          "refined": 0,
+          "angles": 524288
+        },
+        {
+          "kind": "B-omit",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262052,
+          "heads": 261997,
+          "rejections": 24,
+          "observedContrast": 0.49982452392578125,
+          "headsRate": 0.49971961975097656,
+          "rejectionRate": 0.046875,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "C-adaptive",
+          "n": 1024,
+          "reps": 512,
+          "successes": 264647,
+          "heads": 262086,
+          "rejections": 46,
+          "observedContrast": 0.5047740936279297,
+          "headsRate": 0.4998893737792969,
+          "rejectionRate": 0.08984375,
+          "refined": 524288,
+          "angles": 524288
+        },
+        {
+          "kind": "D-exact-kernel",
+          "n": 1024,
+          "reps": 512,
+          "successes": 264647,
+          "heads": 262086,
+          "rejections": 46,
+          "observedContrast": 0.5047740936279297,
+          "headsRate": 0.4998893737792969,
+          "rejectionRate": 0.08984375,
+          "refined": 0,
+          "angles": 0
+        }
+      ]
+    },
+    {
+      "sigma": 1e-7,
+      "delta": 0.05,
+      "p": 0.55,
+      "analyticPower": 0.9394578139042966,
+      "approxN80": 619,
+      "kl": 0.005008366846356839,
+      "rows": [
+        {
+          "kind": "A-rotor",
+          "n": 1024,
+          "reps": 512,
+          "successes": 288533,
+          "heads": 261932,
+          "rejections": 489,
+          "observedContrast": 0.5503330230712891,
+          "headsRate": 0.49959564208984375,
+          "rejectionRate": 0.955078125,
+          "refined": 0,
+          "angles": 524288
+        },
+        {
+          "kind": "B-omit",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262276,
+          "heads": 261933,
+          "rejections": 18,
+          "observedContrast": 0.5002517700195312,
+          "headsRate": 0.49959754943847656,
+          "rejectionRate": 0.03515625,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "C-adaptive",
+          "n": 1024,
+          "reps": 512,
+          "successes": 288533,
+          "heads": 261932,
+          "rejections": 489,
+          "observedContrast": 0.5503330230712891,
+          "headsRate": 0.49959564208984375,
+          "rejectionRate": 0.955078125,
+          "refined": 524288,
+          "angles": 524288
+        },
+        {
+          "kind": "D-exact-kernel",
+          "n": 1024,
+          "reps": 512,
+          "successes": 288533,
+          "heads": 261932,
+          "rejections": 489,
+          "observedContrast": 0.5503330230712891,
+          "headsRate": 0.49959564208984375,
+          "rejectionRate": 0.955078125,
+          "refined": 0,
+          "angles": 0
+        }
+      ]
+    },
+    {
+      "sigma": 2e-8,
+      "delta": 0.25,
+      "p": 0.75,
+      "analyticPower": 1,
+      "approxN80": 25,
+      "kl": 0.13081203594113697,
+      "rows": [
+        {
+          "kind": "A-rotor",
+          "n": 1024,
+          "reps": 512,
+          "successes": 393575,
+          "heads": 261701,
+          "rejections": 512,
+          "observedContrast": 0.7506847381591797,
+          "headsRate": 0.49915504455566406,
+          "rejectionRate": 1,
+          "refined": 0,
+          "angles": 524288
+        },
+        {
+          "kind": "B-omit",
+          "n": 1024,
+          "reps": 512,
+          "successes": 262159,
+          "heads": 261361,
+          "rejections": 22,
+          "observedContrast": 0.5000286102294922,
+          "headsRate": 0.4985065460205078,
+          "rejectionRate": 0.04296875,
+          "refined": 0,
+          "angles": 0
+        },
+        {
+          "kind": "C-adaptive",
+          "n": 1024,
+          "reps": 512,
+          "successes": 393575,
+          "heads": 261701,
+          "rejections": 512,
+          "observedContrast": 0.7506847381591797,
+          "headsRate": 0.49915504455566406,
+          "rejectionRate": 1,
+          "refined": 524288,
+          "angles": 524288
+        },
+        {
+          "kind": "D-exact-kernel",
+          "n": 1024,
+          "reps": 512,
+          "successes": 393575,
+          "heads": 261701,
+          "rejections": 512,
+          "observedContrast": 0.7506847381591797,
+          "headsRate": 0.49915504455566406,
+          "rejectionRate": 1,
+          "refined": 0,
+          "angles": 0
+        }
+      ]
+    }
+  ],
+  "witnesses": [
+    {
+      "sigma": 1,
+      "threshold": -1e-8,
+      "analyticDisagreement": 5e-9,
+      "rows": [
+        {
+          "kind": "A-upfront",
+          "count": 100000,
+          "headsRate": 0.50187,
+          "recordPlusRate": 0.50187,
+          "disagreeRate": 0,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            49813,
+            0,
+            0,
+            50187
+          ]
+        },
+        {
+          "kind": "B-independent-record",
+          "count": 100000,
+          "headsRate": 0.49919,
+          "recordPlusRate": 0.50019,
+          "disagreeRate": 0.50246,
+          "inconsistentMargin": 0.50246,
+          "repeatMismatch": 0.4999,
+          "joint": [
+            24908,
+            25173,
+            25073,
+            24846
+          ]
+        },
+        {
+          "kind": "D-exact-deferred",
+          "count": 100000,
+          "headsRate": 0.49878,
+          "recordPlusRate": 0.49878,
+          "disagreeRate": 0,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            50122,
+            0,
+            0,
+            49878
+          ]
+        },
+        {
+          "kind": "E-witness-first",
+          "count": 100000,
+          "headsRate": 0.50122,
+          "recordPlusRate": 0.50122,
+          "disagreeRate": 0,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            49878,
+            0,
+            0,
+            50122
+          ]
+        }
+      ]
+    },
+    {
+      "sigma": 1e-7,
+      "threshold": -0.1,
+      "analyticDisagreement": 0.05,
+      "rows": [
+        {
+          "kind": "A-upfront",
+          "count": 100000,
+          "headsRate": 0.55178,
+          "recordPlusRate": 0.50187,
+          "disagreeRate": 0.04991,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            44822,
+            0,
+            4991,
+            50187
+          ]
+        },
+        {
+          "kind": "B-independent-record",
+          "count": 100000,
+          "headsRate": 0.55033,
+          "recordPlusRate": 0.50019,
+          "disagreeRate": 0.50128,
+          "inconsistentMargin": 0.49608,
+          "repeatMismatch": 0.4999,
+          "joint": [
+            22410,
+            22557,
+            27571,
+            27462
+          ]
+        },
+        {
+          "kind": "D-exact-deferred",
+          "count": 100000,
+          "headsRate": 0.54908,
+          "recordPlusRate": 0.49865,
+          "disagreeRate": 0.05043,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            45092,
+            0,
+            5043,
+            49865
+          ]
+        },
+        {
+          "kind": "E-witness-first",
+          "count": 100000,
+          "headsRate": 0.55202,
+          "recordPlusRate": 0.50122,
+          "disagreeRate": 0.0508,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            44798,
+            0,
+            5080,
+            50122
+          ]
+        }
+      ]
+    },
+    {
+      "sigma": 2e-8,
+      "threshold": -0.5,
+      "analyticDisagreement": 0.25,
+      "rows": [
+        {
+          "kind": "A-upfront",
+          "count": 100000,
+          "headsRate": 0.75122,
+          "recordPlusRate": 0.50187,
+          "disagreeRate": 0.24935,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            24878,
+            0,
+            24935,
+            50187
+          ]
+        },
+        {
+          "kind": "B-independent-record",
+          "count": 100000,
+          "headsRate": 0.74998,
+          "recordPlusRate": 0.50019,
+          "disagreeRate": 0.50099,
+          "inconsistentMargin": 0.37542,
+          "repeatMismatch": 0.4999,
+          "joint": [
+            12442,
+            12560,
+            37539,
+            37459
+          ]
+        },
+        {
+          "kind": "D-exact-deferred",
+          "count": 100000,
+          "headsRate": 0.74926,
+          "recordPlusRate": 0.50045,
+          "disagreeRate": 0.24881,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            25074,
+            0,
+            24881,
+            50045
+          ]
+        },
+        {
+          "kind": "E-witness-first",
+          "count": 100000,
+          "headsRate": 0.75197,
+          "recordPlusRate": 0.50122,
+          "disagreeRate": 0.25075,
+          "inconsistentMargin": 0,
+          "repeatMismatch": 0,
+          "joint": [
+            24803,
+            0,
+            25075,
+            50122
+          ]
+        }
+      ]
+    }
+  ]
+}
