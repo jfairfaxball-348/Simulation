@@ -1,0 +1,23 @@
+{
+  "witness": {
+    "trigger": 15,
+    "actuationTime": 16,
+    "amplitude": 0.125,
+    "maxTranscriptDifference": 0.35905780058609693,
+    "finalSnapshotMax": 0.06749384035998696,
+    "bothAllEnginesExact": true
+  },
+  "energyControl": {
+    "N": 257,
+    "T": 128,
+    "k": 0.25,
+    "d": 0.03,
+    "gamma": 0.01,
+    "finalWaveEnergy": 0.013203067791191564,
+    "heat": 0.4779703122566928,
+    "signedRestoringAndSourceWork": 0.4911733800478846,
+    "maxResidual": 1.8318679906315083e-15,
+    "nonnegativeHeat": true,
+    "scope": "separate homogeneous centered-damping model; onsite nonlinear force counted as signed work, not assumed to conserve discrete potential; heat is persistent local ledger without feedback"
+  }
+}
