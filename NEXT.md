@@ -15,6 +15,10 @@ B004 demonstrated exact autonomous nonlinear/chaotic-map ledgers for a structure
 
 Secondary queue: deferred random-walk bridge and Rule 90 benchmarks; information lower bounds for recording policies; mixing conditions for approximate interventional equivalence; foundational observational distinguishability; quantum-compatible models only after classical contracts are clear.
 
-## SBS002 — Operation Conditional Audit (parallel priority)
+## SBS002 — Operation Conditional Audit (completed bounded checkpoint)
 
 Read [SBS001](research/workstreams/statistical-blind-spot/2026-12-14-SBS001.md) and run node experiments/statistical-blind-spot/coin-threshold.js. Controlled rotor experiment exposed an omitted dependency under precision refinement while exact conditional kernels remained indistinguishable. Pursue robust intervention design, real coin dynamics and nuisance/precision constraints, adaptive cumulative KL budgets and committed witness consistency. Integrate the threshold experiment with B005's tree/active recorder; preserve distinction between toy-model falsification and empirical physics. See the SBS001 next-step list.
+
+## SBS003 — Operation Context Invariance (parallel priority)
+
+Read [SBS002](research/workstreams/statistical-blind-spot/2026-12-14-SBS002.md), replay hidden-interaction.js and context-transfer.js, and preserve B005. A literal-context refinement policy passed familiar audits but failed matched nuisance-context transfer; canonical-key repair eliminated this signature. Develop learned equivalence classes without oracle knowledge, resource-priced transfer and held-out audits, nuisance drift and uncertainty, multiple hidden interactions, committed active witnesses and conditional replay. Continue 3-D coin mechanics and physical calibration as open tasks. No empirical simulation evidence.
