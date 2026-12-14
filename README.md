@@ -115,6 +115,8 @@ B001–B002 established restricted deferred histories and geometric causal-cone 
 
 [SBS001 — Operation Statistical Blind Spot](research/workstreams/statistical-blind-spot/2026-12-14-SBS001.md) inverts the buffering question: can an embedded observer detect a specific omitted physical dependency? A toy rotating-coin model demonstrates controlled amplification and conditional tests that distinguish an omission-only surrogate despite equal pooled outcomes. Exact statistical kernels and consistent conditional replay are counterexamples to universal detectability. Derived transcript KL/TV bounds clarify cumulative observation budgets. SBS002 develops realistic control/noise constraints and conditional audit strategies; no real-world simulation signature has been established.
 
+[SBS002 — Operation Conditional Audit](research/workstreams/statistical-blind-spot/2026-12-14-SBS002.md) executed hidden-parity discovery and matched context-transfer experiments. A literal-key adaptive shortcut failed under nuisance-context variation; canonical-key repair and exact effective kernels are negative controls. Information-theoretic bounds distinguish dependency identification from detection. SBS003 tests learned invariances and witness commitments; no real coin measurements or evidence of simulation.
+
 ## Long-term commitment
 
 The broad simulation hypothesis may contain formulations that cannot be distinguished from alternative descriptions by any available observation. That possibility is itself a research question: establish the exact assumptions, scope and consequences of the limitation, and investigate narrower or different formulations where meaningful.
