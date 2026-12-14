@@ -12,4 +12,6 @@ B003 establishes an exact-real linear Green-function hybrid and a quantitative u
 4. Verify expected cone coverage empirically for iid final-site queries and measure the weighted break-even for many sources, sparse/dense queries, cold/warm caches. Include a fair streaming reference for predetermined recorders, and compare representation costs not just fine updates.
 5. Record executable code, raw results and negative findings, distinguish model results from physical claims, update this file and commit.
 
+The [B003 Gaussian extension](research/workstreams/buffering/2026-12-14-B003-gaussian.md) provides an exact conditional-sampling control; generalize its rank/record accounting rather than independently resampling marginals.
+
 Secondary queue: exact deferred random-walk bridge and Rule 90 benchmarks; information lower bounds for recording policies; mixing conditions for approximate interventional equivalence; foundational observational distinguishability; quantum-compatible models only after classical contracts are clear.

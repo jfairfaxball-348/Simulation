@@ -107,9 +107,9 @@ This complementary direction remains open. Other workstreams may proceed in para
 
 ## Current status
 
-**Foundation established; first mathematical and computational checkpoint recorded.**
+**B003 completed: causal debt quantified in a restricted classical model.**
 
-B001–B002 establishes restricted deferred-history constructions and the exact cost of a geometric causal-cone algorithm, and records a seeded classical coupled-map benchmark. The hybrid engine and its statistical/causal equivalence remain unverified. No empirical detection of a simulated universe is claimed. B003 will test causal debt using a common falling-tree model and three engines.
+B001–B002 establishes restricted deferred-history constructions and the exact cost of a geometric causal-cone algorithm, and records a seeded classical coupled-map benchmark. [B003](research/workstreams/buffering/2026-12-14-B003.md) establishes an exact-real linear hybrid with reduced fine-update counts, derives geometric debt and record bounds, and records a nonlinear superposition obstruction. Its [Gaussian extension](research/workstreams/buffering/2026-12-14-B003-gaussian.md) demonstrates exact conditional sampling for a restricted source prior. General nonlinear/chaotic hybrids remain open; no empirical detection of a simulated universe is claimed. B004 will investigate nonlinear boundary ledgers.
 
 ## Long-term commitment
 
