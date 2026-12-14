@@ -111,6 +111,10 @@ This complementary direction remains open. Other workstreams may proceed in para
 
 B001–B002 established restricted deferred histories and geometric causal-cone costs. [B003](research/workstreams/buffering/2026-12-14-B003.md) established a linear Green-function hybrid, causal-debt bounds and nonlinear superposition failure; the [Gaussian extension](research/workstreams/buffering/2026-12-14-B003-gaussian.md) demonstrated exact conditional sampling for a restricted prior. [B004](research/workstreams/buffering/2026-12-14-B004.md) establishes an exact nonlinear regional ledger under structured backgrounds, proves a boundary-information obstruction and fixed-horizon replay promotion guarantee, and tests active environmental records, a controlled chaotic-map extension and adversarial historical queries. Independent backgrounds and exhaustive historical queries can erase or reverse savings. B005 targets local causal equivalence and online liability management. No empirical detection of a simulated universe is claimed.
 
+### Complementary workstream: Statistical Blind Spot
+
+[SBS001 — Operation Statistical Blind Spot](research/workstreams/statistical-blind-spot/2026-12-14-SBS001.md) inverts the buffering question: can an embedded observer detect a specific omitted physical dependency? A toy rotating-coin model demonstrates controlled amplification and conditional tests that distinguish an omission-only surrogate despite equal pooled outcomes. Exact statistical kernels and consistent conditional replay are counterexamples to universal detectability. Derived transcript KL/TV bounds clarify cumulative observation budgets. SBS002 develops realistic control/noise constraints and conditional audit strategies; no real-world simulation signature has been established.
+
 ## Long-term commitment
 
 The broad simulation hypothesis may contain formulations that cannot be distinguished from alternative descriptions by any available observation. That possibility is itself a research question: establish the exact assumptions, scope and consequences of the limitation, and investigate narrower or different formulations where meaningful.
