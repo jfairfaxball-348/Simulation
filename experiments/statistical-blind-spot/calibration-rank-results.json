@@ -1,0 +1,52 @@
+{
+  "seed": 20261215,
+  "n": 20,
+  "k": 5,
+  "reps": 128,
+  "firstQuery": "global reversal (all ones); known odd parity, no information about identity",
+  "assumption": "noiseless parity answers, or exact calibrated conditional kernels; not finite noisy coin trials",
+  "rows": [
+    {
+      "rank": 1,
+      "meanCandidates": 15504,
+      "unique": 0,
+      "min": 15504,
+      "max": 15504
+    },
+    {
+      "rank": 4,
+      "meanCandidates": 1940.1875,
+      "unique": 0,
+      "min": 1808,
+      "max": 2068
+    },
+    {
+      "rank": 8,
+      "meanCandidates": 122.4921875,
+      "unique": 0,
+      "min": 90,
+      "max": 147
+    },
+    {
+      "rank": 12,
+      "meanCandidates": 8.640625,
+      "unique": 0,
+      "min": 3,
+      "max": 18
+    },
+    {
+      "rank": 16,
+      "meanCandidates": 1.5,
+      "unique": 78,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "rank": 20,
+      "meanCandidates": 1,
+      "unique": 128,
+      "min": 1,
+      "max": 1
+    }
+  ]
+}
