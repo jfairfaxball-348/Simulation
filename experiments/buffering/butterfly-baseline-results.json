@@ -1,0 +1,65 @@
+{
+  "N": 1024,
+  "T": 768,
+  "observer": 128,
+  "epsilon": 1e-12,
+  "threshold": 0.000001,
+  "seed": 20261214,
+  "firstDetectableAtObserver": 310,
+  "rows": [
+    {
+      "t": 64,
+      "affected": 32,
+      "continuousUpdates": 65536,
+      "bufferedUpdates": 4096,
+      "undisturbed": 0.5874423917377972,
+      "disturbed": 0.5874423917377972,
+      "absoluteDifference": 0
+    },
+    {
+      "t": 128,
+      "affected": 91,
+      "continuousUpdates": 131072,
+      "bufferedUpdates": 16384,
+      "undisturbed": 0.8769846030383079,
+      "disturbed": 0.8769846030383079,
+      "absoluteDifference": 0
+    },
+    {
+      "t": 256,
+      "affected": 211,
+      "continuousUpdates": 262144,
+      "bufferedUpdates": 65536,
+      "undisturbed": 0.6342310350907764,
+      "disturbed": 0.6342310350907764,
+      "absoluteDifference": 0
+    },
+    {
+      "t": 384,
+      "affected": 333,
+      "continuousUpdates": 393216,
+      "bufferedUpdates": 147456,
+      "undisturbed": 0.3009367385407734,
+      "disturbed": 0.9512956087034736,
+      "absoluteDifference": 0.6503588701627002
+    },
+    {
+      "t": 512,
+      "affected": 460,
+      "continuousUpdates": 524288,
+      "bufferedUpdates": 262144,
+      "undisturbed": 0.9697770973746976,
+      "disturbed": 0.6069776524166679,
+      "absoluteDifference": 0.36279944495802974
+    },
+    {
+      "t": 768,
+      "affected": 712,
+      "continuousUpdates": 786432,
+      "bufferedUpdates": 524288,
+      "undisturbed": 0.5687222120751887,
+      "disturbed": 0.962372199829489,
+      "absoluteDifference": 0.39364998775430027
+    }
+  ]
+}
