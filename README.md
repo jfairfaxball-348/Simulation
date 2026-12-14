@@ -107,9 +107,9 @@ This complementary direction remains open. Other workstreams may proceed in para
 
 ## Current status
 
-**B003 completed: causal debt quantified in a restricted classical model.**
+**B004 completed: autonomous nonlinear boundary ledgers and causal bankruptcy.**
 
-B001–B002 establishes restricted deferred-history constructions and the exact cost of a geometric causal-cone algorithm, and records a seeded classical coupled-map benchmark. [B003](research/workstreams/buffering/2026-12-14-B003.md) establishes an exact-real linear hybrid with reduced fine-update counts, derives geometric debt and record bounds, and records a nonlinear superposition obstruction. Its [Gaussian extension](research/workstreams/buffering/2026-12-14-B003-gaussian.md) demonstrates exact conditional sampling for a restricted source prior. General nonlinear/chaotic hybrids remain open; no empirical detection of a simulated universe is claimed. B004 will investigate nonlinear boundary ledgers.
+B001–B002 established restricted deferred histories and geometric causal-cone costs. [B003](research/workstreams/buffering/2026-12-14-B003.md) established a linear Green-function hybrid, causal-debt bounds and nonlinear superposition failure; the [Gaussian extension](research/workstreams/buffering/2026-12-14-B003-gaussian.md) demonstrated exact conditional sampling for a restricted prior. [B004](research/workstreams/buffering/2026-12-14-B004.md) establishes an exact nonlinear regional ledger under structured backgrounds, proves a boundary-information obstruction and fixed-horizon replay promotion guarantee, and tests active environmental records, a controlled chaotic-map extension and adversarial historical queries. Independent backgrounds and exhaustive historical queries can erase or reverse savings. B005 targets local causal equivalence and online liability management. No empirical detection of a simulated universe is claimed.
 
 ## Long-term commitment
 
