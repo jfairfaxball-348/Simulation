@@ -97,17 +97,19 @@ Agents working independently should share their results through the repository, 
 
 ## Initial research direction
 
-A proposed first foundational investigation is **S01: observational distinguishability**.
+The active first investigation is **B001–B003: buffering, the butterfly constraint and causal debt**, spanning S01, S02, S03, S06 and S08. It compares three engines on the same grounding event: continuous evolution, exact deferred evolution, and hybrid coarse/fine evolution. See the [B001–B002 checkpoint](research/workstreams/buffering/2026-12-14-B001-B002.md), [reproducible benchmark](experiments/buffering/butterfly-baseline.js) and [next session](NEXT.md).
+
+A complementary foundational investigation is **S01: observational distinguishability**.
 
 Specify a class of underlying implementations, the observations available to an embedded observer, and competing models. Derive conditions under which their observable distributions coincide and conditions under which a discriminating experiment could exist. Test the framework using simple finite computational examples, then identify which additional assumptions would make a simulation model empirically vulnerable.
 
-This is a proposed starting investigation, not a completed theorem or experiment. Other workstreams may proceed in parallel, and the order may change when a more informative opportunity emerges.
+This complementary direction remains open. Other workstreams may proceed in parallel, and the order may change when a more informative opportunity emerges.
 
 ## Current status
 
-**Foundation established; substantive research pending.**
+**Foundation established; first mathematical and computational checkpoint recorded.**
 
-The programme's scope, operating principles and initial workstreams have been defined. No original proof, observational detection or empirical finding is claimed at this stage. The repository is structured to support future bounded agent sessions and cumulative research rather than a fixed completion deadline.
+B001–B002 establishes restricted deferred-history constructions and the exact cost of a geometric causal-cone algorithm, and records a seeded classical coupled-map benchmark. The hybrid engine and its statistical/causal equivalence remain unverified. No empirical detection of a simulated universe is claimed. B003 will test causal debt using a common falling-tree model and three engines.
 
 ## Long-term commitment
 
