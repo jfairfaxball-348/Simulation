@@ -117,6 +117,8 @@ B001–B002 established restricted deferred histories and geometric causal-cone 
 
 [SBS002 — Operation Conditional Audit](research/workstreams/statistical-blind-spot/2026-12-14-SBS002.md) executed hidden-parity discovery and matched context-transfer experiments. A literal-key adaptive shortcut failed under nuisance-context variation; canonical-key repair and exact effective kernels are negative controls. Information-theoretic bounds distinguish dependency identification from detection. SBS003 tests learned invariances and witness commitments; no real coin measurements or evidence of simulation.
 
+[SBS002 calibration-rank companion](research/workstreams/statistical-blind-spot/2026-12-14-SBS002-calibration-rank.md) independently tests hidden-parity discovery, global reversal and exact calibration ambiguity; complements context transfer.
+
 ## Long-term commitment
 
 The broad simulation hypothesis may contain formulations that cannot be distinguished from alternative descriptions by any available observation. That possibility is itself a research question: establish the exact assumptions, scope and consequences of the limitation, and investigate narrower or different formulations where meaningful.
