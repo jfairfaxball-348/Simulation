@@ -1,0 +1,161 @@
+{
+  "seed": 20261214,
+  "n": 20,
+  "k": 5,
+  "reps": 32,
+  "budgets": [
+    256,
+    1024,
+    4096
+  ],
+  "deltas": [
+    0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "hold": 512,
+  "critical": 276,
+  "exactSize": 0.042342532411092065,
+  "oraclePower": [
+    {
+      "delta": 0,
+      "power": 0.042342532411092065
+    },
+    {
+      "delta": 0.05,
+      "power": 0.7063901712118023
+    },
+    {
+      "delta": 0.1,
+      "power": 0.9977568219757261
+    },
+    {
+      "delta": 0.2,
+      "power": 0.9999999999999932
+    }
+  ],
+  "M": 15504,
+  "rows": [
+    {
+      "delta": 0,
+      "N": 256,
+      "identified": 0,
+      "validated": 2,
+      "scanRejected": 0,
+      "meanScore": 0.248291015625,
+      "oracleValidated": 0,
+      "globalValidated": 2
+    },
+    {
+      "delta": 0,
+      "N": 1024,
+      "identified": 0,
+      "validated": 0,
+      "scanRejected": 0,
+      "meanScore": 0.1217041015625,
+      "oracleValidated": 0,
+      "globalValidated": 2
+    },
+    {
+      "delta": 0,
+      "N": 4096,
+      "identified": 0,
+      "validated": 3,
+      "scanRejected": 0,
+      "meanScore": 0.0609130859375,
+      "oracleValidated": 3,
+      "globalValidated": 4
+    },
+    {
+      "delta": 0.05,
+      "N": 256,
+      "identified": 0,
+      "validated": 2,
+      "scanRejected": 0,
+      "meanScore": 0.244140625,
+      "oracleValidated": 26,
+      "globalValidated": 25
+    },
+    {
+      "delta": 0.05,
+      "N": 1024,
+      "identified": 10,
+      "validated": 7,
+      "scanRejected": 2,
+      "meanScore": 0.12762451171875,
+      "oracleValidated": 23,
+      "globalValidated": 22
+    },
+    {
+      "delta": 0.05,
+      "N": 4096,
+      "identified": 32,
+      "validated": 23,
+      "scanRejected": 29,
+      "meanScore": 0.1009368896484375,
+      "oracleValidated": 23,
+      "globalValidated": 24
+    },
+    {
+      "delta": 0.1,
+      "N": 256,
+      "identified": 8,
+      "validated": 12,
+      "scanRejected": 1,
+      "meanScore": 0.257568359375,
+      "oracleValidated": 32,
+      "globalValidated": 32
+    },
+    {
+      "delta": 0.1,
+      "N": 1024,
+      "identified": 32,
+      "validated": 32,
+      "scanRejected": 29,
+      "meanScore": 0.19915771484375,
+      "oracleValidated": 32,
+      "globalValidated": 32
+    },
+    {
+      "delta": 0.1,
+      "N": 4096,
+      "identified": 32,
+      "validated": 32,
+      "scanRejected": 32,
+      "meanScore": 0.201202392578125,
+      "oracleValidated": 32,
+      "globalValidated": 32
+    },
+    {
+      "delta": 0.2,
+      "N": 256,
+      "identified": 32,
+      "validated": 32,
+      "scanRejected": 30,
+      "meanScore": 0.3994140625,
+      "oracleValidated": 32,
+      "globalValidated": 32
+    },
+    {
+      "delta": 0.2,
+      "N": 1024,
+      "identified": 32,
+      "validated": 32,
+      "scanRejected": 32,
+      "meanScore": 0.40179443359375,
+      "oracleValidated": 32,
+      "globalValidated": 32
+    },
+    {
+      "delta": 0.2,
+      "N": 4096,
+      "identified": 32,
+      "validated": 32,
+      "scanRejected": 32,
+      "meanScore": 0.40234375,
+      "oracleValidated": 32,
+      "globalValidated": 32
+    }
+  ]
+}
