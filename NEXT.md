@@ -32,3 +32,7 @@ Read [SBS003](research/workstreams/statistical-blind-spot/2026-12-15-SBS003.md);
 
 ## EW003 — Operation Physical Leakage Audit (parallel)
 Read [EW002](research/workstreams/empty-watch/2026-12-15-EW002.md); replay node experiments/empty-watch/causal-isolation.js. Compare adversarial lossy encoding to erasure, develop independently calibrated leakage bounds and prospective physical challenge protocol; preserve B005 and SBS004. Complete EW001 literature register and Absolute audit where accessible. No physical anomaly claimed.
+
+
+## LM002 — Operation Fragmentation Capacity (independent Empty Watch substream)
+Read [LM001](research/workstreams/lost-memory/2026-12-15-LM001.md) and [literature register](research/workstreams/lost-memory/literature.md); replay node experiments/lost-memory/digital-flatworm.js. Build capacity-matched optimal erasure/noise codes and geometry LP, calibrate joint head-loss law, test independently forked external store and conflicting private branch memories with committed witnesses. Compare parent-clustered held-out likelihoods. Obtain primary behavioural data if possible; audit Kelso archive and distinguish PARK/daylong state dynamics from associative memory. No empirical information deficit. Preserve B005, SBS004 and EW003.
