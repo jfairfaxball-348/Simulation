@@ -119,6 +119,8 @@ B001–B002 established restricted deferred histories and geometric causal-cone 
 
 [SBS002 calibration-rank companion](research/workstreams/statistical-blind-spot/2026-12-14-SBS002-calibration-rank.md) independently tests hidden-parity discovery, global reversal and exact calibration ambiguity; complements context transfer.
 
+[SBS003 — Operation Context Invariance](research/workstreams/statistical-blind-spot/2026-12-15-SBS003.md) executed finite learned-alias calibration, sequential reference probes and a 2.7M-trial witness-threshold sweep. Exact alias ambiguity persists under unlimited familiar training; targeted witnesses give sharp commitment incompatibility bounds. Synthetic only; physical and resource benchmarks remain open.
+
 ## Long-term commitment
 
 The broad simulation hypothesis may contain formulations that cannot be distinguished from alternative descriptions by any available observation. That possibility is itself a research question: establish the exact assumptions, scope and consequences of the limitation, and investigate narrower or different formulations where meaningful.
