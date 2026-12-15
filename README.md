@@ -138,3 +138,7 @@ There is no predetermined completion date. Each authorised research session is f
 
 ### Empty Watch substream: Lost Memory
 [LM001 — Operation Lost Memory](research/workstreams/lost-memory/2026-12-15-LM001.md) derives conditional fragmentation capacity and fractional geometry bounds, analyses published aggregate planarian familiarity outcomes, and executes six digital memory architectures plus exact-coupled control. [Literature and data register](research/workstreams/lost-memory/literature.md). No certified biological information deficit or empirical simulation evidence.
+
+
+## EW003 — Causal Object checkpoint
+The [quantum-switch audit](research/workstreams/empty-watch/2026-12-15-EW003-causal-object.md) reproduces the DRF bound 1.75 and constructs a noisy conventional quantum model matching all three reported aggregate terms. Full empirical tensor audit blocked on Dryad download; model tensors and executed LP code preserved. Watch A for aggregate/ideal, B for full tensor; no natural Watch C. Existing Physical Leakage Audit remains separate.
