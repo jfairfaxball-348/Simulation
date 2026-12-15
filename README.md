@@ -142,3 +142,7 @@ There is no predetermined completion date. Each authorised research session is f
 
 ## EW003 — Causal Object checkpoint
 The [quantum-switch audit](research/workstreams/empty-watch/2026-12-15-EW003-causal-object.md) reproduces the DRF bound 1.75 and constructs a noisy conventional quantum model matching all three reported aggregate terms. Full empirical tensor audit blocked on Dryad download; model tensors and executed LP code preserved. Watch A for aggregate/ideal, B for full tensor; no natural Watch C. Existing Physical Leakage Audit remains separate.
+
+
+## EW004 — NIST aggregate cross-check
+[EW004](research/workstreams/empty-watch/2026-12-15-EW004.md): Dryad and event binaries inaccessible; two published aggregations of the NIST experiment audited. The largest no-signalling residual (2.59 sigma in Gill) falls to 0.37 sigma in primary Table S-II; fixed-efficiency quantum model matches stationary NS fit. No Watch C. Code and data summary in experiments/empty-watch/nist-bell/.
