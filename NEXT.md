@@ -28,3 +28,7 @@ SBS003 companion input: [calibration-rank study](research/workstreams/statistica
 ## SBS004 — Operation Witness Debt (following SBS003, parallel to B005)
 
 Read [SBS003](research/workstreams/statistical-blind-spot/2026-12-15-SBS003.md); replay learned-context.js and witness-threshold.js. Integrate threshold-matched committed active recorder into B005; compare posterior-consistent effective models, learned approximate invariance and proactive refinement against independent physical anchors. Multiple hidden directions, noisy interventions, finite budgets, causal feedback, full learning/storage costs and independent Node replay; retain realistic 3-D coin dynamics as open task. Preserve B005 and all SBS002 checkpoints. No empirical simulation evidence.
+
+
+## EW003 — Operation Physical Leakage Audit (parallel)
+Read [EW002](research/workstreams/empty-watch/2026-12-15-EW002.md); replay node experiments/empty-watch/causal-isolation.js. Compare adversarial lossy encoding to erasure, develop independently calibrated leakage bounds and prospective physical challenge protocol; preserve B005 and SBS004. Complete EW001 literature register and Absolute audit where accessible. No physical anomaly claimed.
