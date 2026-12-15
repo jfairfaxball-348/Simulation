@@ -1,0 +1,21 @@
+function run(){
+const seed=20261215,n=64,reps=400,p=.08,sites=24,brain=6;
+let s=seed;function u(){s^=s<<13;s^=s>>>17;s^=s<<5;return (s>>>0)/4294967296}function bit(){return +(u()<.5)}function flip(x){return x^+(u()<p)}
+function h(x){return x===0||x===1?0:-x*Math.log2(x)-(1-x)*Math.log2(1-x)}
+function encode(x,a){return x.map((v,i)=>{let z=[],q=i%18;const one=(j)=>z.push({j:[j],v:[flip(v)]});const pair=(j,k)=>{let r=bit();z.push({j:[j,k],v:[flip(r),flip(r^v)]})};if(a==="A"){for(let j=0;j<6;j++)one(j)}if(a==="B"){one(i%6);one((i+3)%6);for(let t of [0,4,9,13])one(6+(q+t)%18)}if(a==="C"){for(let t of [0,3,6,9,12,15])one(6+(q+t)%18)}if(a==="D"){for(let t of [0,6,12])pair(6+(q+t)%18,6+(q+t+1)%18)}if(a==="F"){one(i%6);one((i+3)%6);one(6+q);one(6+(q+9)%18);pair(6+(q+4)%18,6+(q+5)%18)}return z})}
+function decode(z,mask){let payload=0,reads=0,unknown=0;let y=z.map(groups=>{let score=0;for(const g of groups){let c=g.j.filter(j=>mask.has(j)).length;payload+=c;if(c!==g.j.length)continue;reads+=c;let v=g.v.reduce((a,b)=>a^b,0),err=c===1?p:2*p*(1-p);score+=(v?1:-1)*Math.log((1-err)/err)}if(Math.abs(score)<1e-9){unknown++;return bit()}return +(score>0)});return {y,payload,reads,unknown}}
+const range=(a,b)=>Array.from({length:b-a},(_,i)=>a+i);
+let masks={intact:[range(0,24)],headLoss:[range(6,24)],headOnly:[range(0,6)],tailHalf:[range(15,24)],noTissue:[[]]};for(let k of [2,3,6,9,18])masks["split"+k]=Array.from({length:k},(_,j)=>range(6+j*18/k,6+(j+1)*18/k));
+const acc=(x,y)=>x.reduce((a,b,i)=>a+ +(b===y[i]),0)/n;
+let pilot=0;for(let r=0;r<reps;r++){let x=Array.from({length:n},bit);pilot+=acc(x,decode(encode(x,"B"),new Set(masks.headLoss[0])).y)}pilot/=reps;
+let rows=[];for(let [name,parts] of Object.entries(masks)){let totals={};for(let a of ["A","B","C","D","E","F","E_exact"])totals[a]={sum:0,min:0,reads:0,payload:0,unknown:0,fragments:0,joint:[0,0,0,0],sumSq:0};let differences=0;
+for(let r=0;r<reps;r++){let x=Array.from({length:n},bit),enc={};for(let a of ["A","B","C","D","F"])enc[a]=encode(x,a);let scores={};for(let a of Object.keys(totals))scores[a]=[];
+for(let part of parts){let mask=new Set(part),ds={};for(let a of ["A","B","C","D","F"])ds[a]=decode(enc[a],mask);ds.E={y:x.map(v=>v^+(u()>pilot)),payload:0,reads:n,unknown:0};ds.E_exact={...ds.B,payload:0};differences+=ds.B.y.reduce((v,b,i)=>v+ +(b!==ds.E_exact.y[i]),0);
+for(let [a,d] of Object.entries(ds)){let t=totals[a],v=acc(x,d.y);scores[a].push(v);t.sum+=v;t.reads+=d.reads;t.payload+=d.payload;t.unknown+=d.unknown;t.fragments++;for(let i=0;i<n;i++)t.joint[2*x[i]+d.y[i]]++}}
+for(let a of Object.keys(totals)){let sc=scores[a],m=sc.reduce((a,b)=>a+b,0)/sc.length;totals[a].min+=Math.min(...sc);totals[a].sumSq+=m*m}}
+for(let [a,t] of Object.entries(totals)){let accuracy=t.sum/t.fragments,probs=t.joint.map(v=>v/(t.fragments*n)),mi=probs.reduce((v,q,i)=>q?v+q*Math.log2(q/((probs[i&2]+probs[(i&2)+1])*(probs[i&1]+probs[(i&1)+2]))):v,0);let se=Math.sqrt(Math.max(0,(t.sumSq-reps*accuracy*accuracy)/(reps-1))/reps);rows.push({protocol:name,a,accuracy,clusterSE:se,meanWorst:t.min/reps,bitMI:mi,fanoBits:n*(1-h(1-accuracy)),meanLocalPayload:t.payload/t.fragments,meanReads:t.reads/t.fragments,meanUnknown:t.unknown/t.fragments,pairedDifferences:a==="E_exact"?differences:undefined})}}
+let rounds=[];for(let a of ["A","B","C","D","F","E"]){let sums=Array(5).fill(0);for(let r=0;r<reps;r++){let x=Array.from({length:n},bit),current=x.slice();for(let j=0;j<5;j++){current=a==="E"?x.map(v=>v^+(u()>pilot)):decode(encode(current,a),new Set(range(6,15))).y;sums[j]+=acc(x,current)}}rounds.push({a,accuracy:sums.map(v=>v/reps)})}
+let f=.795,g=.645,m=(f+g)/2,delta=f-g,aggregate={f,g,nF:106,nU:104,difference:delta,approxSE:Math.sqrt(f*(1-f)/106+g*(1-g)/104),balancedAccuracy:(1+delta)/2,thresholdMI:h(m)-(h(f)+h(g))/2,fano:1-h((1-delta)/2),maxTrainingBits:1,missingBounds:[(f*106)/117-(g*104+11)/115,(f*106+11)/117-(g*104)/115]};
+aggregate.approx95=[delta-1.96*aggregate.approxSE,delta+1.96*aggregate.approxSE];
+return {seed,n,reps,p,sites,brain,pilot,initialPhysicalPayloadPerArchitecture:384,externalPayload:64,rows,rounds,aggregate,conflict:{sharedSingleRegisterMinimumMeanError:.5,independentBranchMinimumMeanError:0,assumptions:"two descendants learn complementary uniform strings, read same single register with no identity/context"}}}
+console.log(JSON.stringify(run(),null,2));
