@@ -134,3 +134,7 @@ There is no predetermined completion date. Each authorised research session is f
 
 ### Independent workstream: Empty Watch
 [EW002 — Operation Causal Isolation](research/workstreams/empty-watch/2026-12-15-EW002.md) develops the EW001 information-deficit framework, finite-sample Hamming-ball leakage bound and executed hidden-channel/selection controls. No natural Watch C or empirical simulation evidence.
+
+
+### Empty Watch substream: Lost Memory
+[LM001 — Operation Lost Memory](research/workstreams/lost-memory/2026-12-15-LM001.md) derives conditional fragmentation capacity and fractional geometry bounds, analyses published aggregate planarian familiarity outcomes, and executes six digital memory architectures plus exact-coupled control. [Literature and data register](research/workstreams/lost-memory/literature.md). No certified biological information deficit or empirical simulation evidence.
