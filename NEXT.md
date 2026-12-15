@@ -40,3 +40,7 @@ Read [LM001](research/workstreams/lost-memory/2026-12-15-LM001.md) and [literatu
 
 ## EW004 — Operation Held-Out Causal Object (after EW003 Causal Object)
 Read [EW003 Causal Object](research/workstreams/empty-watch/causal-object/README.md), replay python experiments/empty-watch/causal-object/audit.py. Obtain authenticated Dryad CSVs, preserve hashes and import 256 measured entries; independently recompute W, audit normalization and permitted no-signalling, covariance and detection/timing. Fit calibrated quantum models and evaluate held-out residuals; only claim confidence-region separation under justified assumptions. If no deficit, pivot to NIST Shalm event-level Bell-test data, pre-register tests and quantum bounds. Preserve separate EW003 Physical Leakage Audit, LM002 and all previous streams.
+
+
+## EW005 — Operation Event-Level Causal Audit
+Read [EW004](research/workstreams/empty-watch/2026-12-15-EW004.md). Reconcile Gill and NIST Table S-II aggregations from raw records, using NIST training run 03_31 then preselected blind run 17_04 and independent validation. Freeze event definitions and light-cone windows, use all eligible no-click trials and calibrated conditional setting bounds; use anytime-valid e-process with multiple testing correction. Do not treat aggregate fluctuation as physical anomaly. Dryad switch audit remains blocked pending CSV bytes. Preserve other streams.
