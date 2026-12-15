@@ -130,3 +130,7 @@ If one model fails, preserve the result and move to a better question. If a tech
 **Persistence applies to the pursuit of understanding, not to the defence of a particular belief.**
 
 There is no predetermined completion date. Each authorised research session is finite, but the programme can continue as long as meaningful questions remain and the owner chooses to pursue them.
+
+
+### Independent workstream: Empty Watch
+[EW002 — Operation Causal Isolation](research/workstreams/empty-watch/2026-12-15-EW002.md) develops the EW001 information-deficit framework, finite-sample Hamming-ball leakage bound and executed hidden-channel/selection controls. No natural Watch C or empirical simulation evidence.
