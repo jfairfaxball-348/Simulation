@@ -1,0 +1,98 @@
+{
+  "seed": 20261215,
+  "n": 1000,
+  "reps": 2000,
+  "alpha": 0.001,
+  "thresholds": {
+    "0.5": {
+      "k": 550,
+      "size": 0.0008652680424885948
+    },
+    "0.51": {
+      "k": 560,
+      "size": 0.0008579339577952912
+    },
+    "0.525": {
+      "k": 575,
+      "size": 0.0008401597215512118
+    },
+    "0.55": {
+      "k": 599,
+      "size": 0.0009867526785057364
+    }
+  },
+  "rows": [
+    {
+      "leak": 0,
+      "accuracy": 0.4993965,
+      "rejectZero": 0.0005,
+      "rejectBound10percent": 0,
+      "exactPowerZero": 0.0008652680424885948,
+      "exactPowerBound": 2.0575849070688903e-10
+    },
+    {
+      "leak": 0.02,
+      "accuracy": 0.509715,
+      "rejectZero": 0.0055,
+      "rejectBound10percent": 0,
+      "exactPowerZero": 0.006193830926902572,
+      "exactPowerBound": 9.592484592379931e-9
+    },
+    {
+      "leak": 0.05,
+      "accuracy": 0.524806,
+      "rejectZero": 0.06,
+      "rejectBound10percent": 0,
+      "exactPowerZero": 0.06028516288745727,
+      "exactPowerBound": 0.0000014801912620374589
+    },
+    {
+      "leak": 0.1,
+      "accuracy": 0.549816,
+      "rejectZero": 0.5095,
+      "rejectBound10percent": 0.001,
+      "exactPowerZero": 0.5130981984667812,
+      "exactPowerBound": 0.0009867526785057364
+    },
+    {
+      "leak": 0.2,
+      "accuracy": 0.6000865,
+      "rejectZero": 0.9995,
+      "rejectBound10percent": 0.5385,
+      "exactPowerZero": 0.9994063969175647,
+      "exactPowerBound": 0.5394104755457745
+    }
+  ],
+  "selection": {
+    "systems": 256,
+    "bits": 20,
+    "threshold": 17,
+    "selected": 0.285,
+    "prospective": 0.0015,
+    "exactSelected": 0.28110980244405037,
+    "exactProspective": 0.0012884140014648435
+  },
+  "paired": {
+    "trials": 100000,
+    "mismatches": 0,
+    "unflaggedCorrect": 45011
+  },
+  "power": [
+    {
+      "p": 0.51,
+      "n": 47900
+    },
+    {
+      "p": 0.525,
+      "n": 7800
+    },
+    {
+      "p": 0.55,
+      "n": 2000
+    },
+    {
+      "p": 0.6,
+      "n": 500
+    }
+  ]
+}
