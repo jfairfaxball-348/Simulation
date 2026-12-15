@@ -36,3 +36,7 @@ Read [EW002](research/workstreams/empty-watch/2026-12-15-EW002.md); replay node 
 
 ## LM002 — Operation Fragmentation Capacity (independent Empty Watch substream)
 Read [LM001](research/workstreams/lost-memory/2026-12-15-LM001.md) and [literature register](research/workstreams/lost-memory/literature.md); replay node experiments/lost-memory/digital-flatworm.js. Build capacity-matched optimal erasure/noise codes and geometry LP, calibrate joint head-loss law, test independently forked external store and conflicting private branch memories with committed witnesses. Compare parent-clustered held-out likelihoods. Obtain primary behavioural data if possible; audit Kelso archive and distinguish PARK/daylong state dynamics from associative memory. No empirical information deficit. Preserve B005, SBS004 and EW003.
+
+
+## EW004 — Operation Held-Out Causal Object (after EW003 Causal Object)
+Read [EW003 Causal Object](research/workstreams/empty-watch/causal-object/README.md), replay python experiments/empty-watch/causal-object/audit.py. Obtain authenticated Dryad CSVs, preserve hashes and import 256 measured entries; independently recompute W, audit normalization and permitted no-signalling, covariance and detection/timing. Fit calibrated quantum models and evaluate held-out residuals; only claim confidence-region separation under justified assumptions. If no deficit, pivot to NIST Shalm event-level Bell-test data, pre-register tests and quantum bounds. Preserve separate EW003 Physical Leakage Audit, LM002 and all previous streams.
